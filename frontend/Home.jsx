@@ -318,7 +318,7 @@ const Home = () => {
       {active === "home" && (
         <div className="home-container">
           <div className="home-content">
-            <img src="./1690953926457.jpg" alt="Profile" className="profile-image" />
+            <img src="/profile.jpg" alt="Profile" className="profile-image" />
             <h1 className="home-title">Vaibhav Mehra</h1>
             <p className="home-role">Associate Software Engineer</p>
             <p className="home-summary">
